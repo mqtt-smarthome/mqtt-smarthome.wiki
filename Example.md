@@ -86,8 +86,9 @@ Common:
 - type: Temperature Sensors
 - Unit: "°C"
 - valueType: float
-- min:
-- max: 
+- writabe: true|false
+  - min:
+  - max: 
 
 ## KNX
 
@@ -120,4 +121,26 @@ lox/meta/...
   "details":{"format":"%.2f°C"},
   "uuidAction":"b26402ce-6e29-11e2-8339ecc3404b2f22"}
 }
+```
+
+## KM200 (Buders)
+
+Read Only
+```
+km200/status/system/sensors/temperatures/outdoor_t1 
+{"ts":1511563659,"val":9.9,"km200_unitOfMeasure":"C"}
+
+km200/meta/system/sensors/temperatures/outdoor_t1 {"native":{"type":"floatValue","writeable":0,"recordable":1,"unitOfMeasure":"C"}}
+
+```
+
+Writable
+
+```
+km200/status/heatingCircuits/hc1/temperatureLevels/day 
+{"ts":1511563660,"val":21,"km200_unitOfMeasure":"C"}
+
+km200/meta/heatingCircuits/hc1/temperatureLevels/day 
+{"native":{"type":"floatValue","writeable":1,"recordable":1,"unitOfMeasure":"C","minValue":6,"maxValue":30}}
+
 ```
