@@ -1,4 +1,10 @@
 # Switched Lamp
+
+Common:
+- type: Switch
+- valueType: boolean
+- encoding on|off
+
 ## KNX
 
 Example by https://github.com/owagner/knx2mqtt 
@@ -72,3 +78,46 @@ Proposed Meta Database Schema
      
   }
 }
+```
+
+# Temperature Sensors
+
+Common:
+- type: Temperature Sensors
+- Unit: "°C"
+- valueType: float
+- min:
+- max: 
+
+## KNX
+
+```
+knx/status/Heating/Temperature/Living Room
+{
+  "ts":1511562715211,
+  "lc":1511562715211,
+  "knx_src_addr":"1.1.7",
+  "knx_dpt":"9.001", // DPT_Value_Temp , Range: -273 °C ... 670 760 °C, Unit "°C" 
+  "knx_textual":
+  "21.54 °C",
+  "val":21.54
+}
+```
+
+## Loxone
+
+```
+lox/state/Living Room/temperature/temp_lr
+{
+  "val":20.03,
+  "ts":1511563136,
+  "native":{"value":"20.03°C","type":"InfoOnlyAnalog"}
+}
+
+lox/meta/...
+{"native":
+  {"type":"InfoOnlyAnalog",
+  "details":{"format":"%.2f°C"},
+  "uuidAction":"b26402ce-6e29-11e2-8339ecc3404b2f22"}
+}
+```
