@@ -21,6 +21,23 @@ knx/status/Lights/Switch feedback/Living Room Lamp
 }
 ```
 
+Proposed Meta Database Schema
+
+```
+{
+  "id": "object-id",
+  "type": "...", 
+  "name": "...",
+  "parent": "..." 
+  attribute?
+  "common": {   
+      
+  },
+  "native": {     
+     
+  }
+}
+```
 
 ## Loxone
 
@@ -36,3 +53,20 @@ lox/state/Living Room/Lights/Lamp
   "native":{"active":"off","type":"Switch"}
 }
 ```
+
+Proposed Meta Database Schema
+
+```
+{
+  "id": "object-id",
+  "type": "...", 
+  "name": "...",
+  "parent": "..." 
+  attribute?
+  "common": {   
+      
+  },
+  "native": {     
+     
+  }
+}
