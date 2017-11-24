@@ -25,8 +25,8 @@ Proposed Meta Database Schema
 
 ```
 {
-  "id": "object-id",
-  "type": "...", 
+  "id": "Lights/Switch feedback/Living Room Lamp",
+  "type": "Switch", 
   "name": "...",
   "parent": "..." 
   attribute?
@@ -38,6 +38,8 @@ Proposed Meta Database Schema
   }
 }
 ```
+
+How to store type (== boolean) and encoding ("on"/"off")
 
 ## Loxone
 
@@ -58,8 +60,8 @@ Proposed Meta Database Schema
 
 ```
 {
-  "id": "object-id",
-  "type": "...", 
+  "id": "Living Room/Lights/Lamp",
+  "type": "Switch", 
   "name": "...",
   "parent": "..." 
   attribute?
