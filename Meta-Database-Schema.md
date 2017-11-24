@@ -21,14 +21,22 @@
    // .... more transformed sub-objects (tbd: where does transformation take place?)
 }
 ```
-## Common Attributes
+## Top level Attributes
 
-* ...
+* id (mandatory)
+* name (mandatory?)
+* type (mandatory)
 * ...
 
-## Object types
+#### Object types
 
 * device
 * datapoint
 * enumeration
 * ...?
+
+## Common Attributes
+
+* ...
+* ...
+
