@@ -21,9 +21,14 @@
    // .... more transformed sub-objects (tbd: where does transformation take place?)
 }
 ```
+## Common Attributes
+
+* ...
+* ...
 
 ## Object types
 
 * device
 * datapoint
 * enumeration
+* ...?
