@@ -26,17 +26,20 @@
 * id (mandatory)
 * name (mandatory?)
 * type (mandatory)
+* ...?
 * ...
 
 #### Object types
 
-* device
-* datapoint
-* enumeration
+* device?
+* channel? (child of device? tbd: necessary?)
+* datapoint (describes a specific topic. tdb: naming? better call it `topic`?)
+* enumeration (could be a e.g. a room that contains devices/channels/datapoints...)
 * ...?
+* ...
 
 ## Common Attributes
 
-* ...
+* ...?
 * ...
 
