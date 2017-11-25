@@ -1,5 +1,3 @@
-# Proposal of an MQTT Smarthome 2.0
-
 Let me introduce a few words that we'll be using in this document:
 
 Datapoint: The semantic description for a certain datapoint, e.g. "hue of a light bulb"  
