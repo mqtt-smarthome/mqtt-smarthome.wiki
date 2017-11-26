@@ -80,3 +80,23 @@ Example: State of a light at 50% brightness and a color temperature of 6500K
 ```javascript
 {val:0.5, ct: 6500}
 ```
+
+## Optional Datapoint: Color
+
+### Common Field for Color
+
+* hue:
+* sat: 
+
+### Metadata
+
+* type: "Light"
+* dimmable: true (optional)
+* adjustableColor: true
+* hue
+  * default: 0
+  * type: int
+  * min: 0
+  * max: 360
+  * unit: "°"
+* set: ...
