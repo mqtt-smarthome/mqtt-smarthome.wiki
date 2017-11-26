@@ -8,6 +8,7 @@ Topic: The actuall MQTT topic a message will be posted on.
 Payload: The actuall MQTT payload of such a message. Datatype can be JSON or String.  
 Message: Topic with payload  
 
+Device: Typically a physical device such as an AVR or a bridge to other home automation systems such as KNX/Homematic.
 Service: One device can have multiple services. A service can have exactly one state.  
 
 ## Datapoints and Topics
