@@ -147,9 +147,9 @@ vs.
 
 vs. 
 
-    manufacturer/maintenance/device/ID/available -> true | false (last will message)
+    manufacturer/maintenance/device_ID/available -> true | false (last will message)
     bridgeName  /maintenance/bridge   /available -> true | false (last will message)
-    bridgeName  /maintenance/device/ID/available -> true | false
+    bridgeName  /maintenance/device_ID/available -> true | false
 
 Introduce `maintenance` status messages instead of the former `connected`:
 
