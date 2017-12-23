@@ -138,8 +138,8 @@ The "1.0" topic structure is optimized for bridges:
 
 vs.
 
-             deviceID/_/service/datapoint -> value
-    bridgeID-deviceID/_/service/datapoint -> value
+    manufacturer/_/device_ID/service/datapoint -> value
+    bridge      /_/device_ID/service/datapoint -> value
 
 ## Maintenance and unreachable detection
 
@@ -147,8 +147,9 @@ vs.
 
 vs. 
 
-    bridgeID-deviceID/maintenance/available -> true | false (last will message)
-             deviceID/maintenance/available -> true | false (last will message)
+    manufacturer/maintenance/device/ID/available -> true | false (last will message)
+    bridgeName  /maintenance/bridge   /available -> true | false (last will message)
+    bridgeName  /maintenance/device/ID/available -> true | false
 
 Introduce `maintenance` status messages instead of the former `connected`:
 
